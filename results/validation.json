@@ -1,0 +1,11 @@
+{
+  "state": "pass",
+  "conditions": 120,
+  "command_steps_reconstructed": 14400,
+  "census_sha256": "c1bc795546a89c5038c797272b530805829622fb767d58cb99d54abcb28c7505",
+  "counts": {
+    "source": 27,
+    "time_scaled": 0
+  },
+  "scope": "Scalar reconstruction of authored command inputs and finite-difference metrics, not physical acceleration or robot safety."
+}
